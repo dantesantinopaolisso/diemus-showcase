@@ -1,5 +1,13 @@
 # Novedades de DIEMUS
 
+## Beta Android 0.25.0 (4455) · 14 de diciembre de 2026
+
+- **Historial de WOD.** El detalle de cada tramo muestra la carga prevista y la que registraste, con su unidad.
+- **Periodización por bloques.** El Coach conserva el trabajo compatible con el tiempo, el equipo y la fase. En cuerpo completo alterna los movimientos principales e incluye empuje y tracción cuando el equipo lo permite.
+- **Nutrición.** Probamos la búsqueda por marca y la apertura de la porción declarada en el Galaxy.
+
+<img src="assets/wod-historial.png" width="280" alt="Detalle de un WOD de prueba con 30 libras previstas y 20 libras registradas por mancuerna">
+
 ## Beta Android 0.25.0 (4454) · 14 de diciembre de 2026
 
 - **Entrenar.** Autorregulación RIR permite ajustar repeticiones con sesiones comparables. Plan guiado considera la rutina reciente al preparar una sesión larga de gimnasio.
