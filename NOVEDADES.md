@@ -1,5 +1,10 @@
 # Novedades de DIEMUS
 
+## Beta Android 0.25.0 (4447) · 14 de diciembre de 2026
+
+- **Mi plan.** La creación manual y la importación tienen su propia tarjeta. Método y foco quedó destacado junto al Plan automático y Coach IA.
+- **Importación.** La revisión avisa antes de guardar si falta resolver un ejercicio o si los tiempos superan el máximo del día.
+
 ## Beta Android 0.25.0 (4446) · 14 de diciembre de 2026
 
 - **Entrenar.** Nuevas variantes ilustradas de landmine, métodos de periodización y un plan de alto volumen que toma como referencia las sesiones previas.
