@@ -1,5 +1,13 @@
 # Novedades de DIEMUS
 
+## Beta Android 0.25.0 (4450) · 14 de diciembre de 2026
+
+- **Perfil.** La etiqueta de Apariencia se ve completa en Preferencias.
+- **Alimentos habituales.** Las ilustraciones acompañan el color de la tarjeta en proteínas, carbohidratos, grasas y verduras.
+- **Entrenar.** Plan automático incorporó una variante por bloques con dos semanas de base y dos de fuerza.
+
+<img src="assets/alimentos-habituales.png" width="280" alt="Alimentos habituales con las tarjetas de Pastas, Panes y Papa seleccionadas">
+
 ## Beta Android 0.25.0 (4449) · 14 de diciembre de 2026
 
 - **Entrenar.** La importación de WOD y circuitos conserva la carga de cada estación, incluida la unidad y si es por mano. Al entrenar podés anotar el peso que usaste.
