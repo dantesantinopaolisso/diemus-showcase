@@ -1,5 +1,10 @@
 # Novedades de DIEMUS
 
+## Beta Android 0.25.0 (4448) · 14 de diciembre de 2026
+
+- **Cuenta.** Podés volver desde la guía web de DIEMUS e ingresar un código de confirmación o recuperación que ya recibiste.
+- **Correo.** El envío con remitente de marca sigue en preparación.
+
 ## Beta Android 0.25.0 (4447) · 14 de diciembre de 2026
 
 - **Mi plan.** La creación manual y la importación tienen su propia tarjeta. Método y foco quedó destacado junto al Plan automático y Coach IA.
