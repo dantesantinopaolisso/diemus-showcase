@@ -1,0 +1,10 @@
+# Novedades de DIEMUS
+
+## Beta Android 0.25.0 (4446) · 14 de diciembre de 2026
+
+- **Entrenar.** Nuevas variantes ilustradas de landmine, métodos de periodización y un plan de alto volumen que toma como referencia las sesiones previas.
+- **Importación.** Los ejercicios por contactos conservan su unidad y sus pausas. Los bloques For Time se revisan contra el tiempo disponible. Las indicaciones del plan quedan en la biblioteca de quien lo importa.
+- **Nutrición.** Se pueden revisar los objetivos según el historial reciente y deshacer ajustes de comidas futuras. El catálogo regional incluye 1.504 formulaciones de Argentina y Paraguay.
+- **Disponibilidad.** La beta de iPhone se distribuye por TestFlight. La próxima versión y la validación completa de las fotos en el diario siguen en preparación.
+
+[Volver a DIEMUS](README.md)
