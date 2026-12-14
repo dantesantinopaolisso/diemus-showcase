@@ -1,5 +1,12 @@
 # Novedades de DIEMUS
 
+## Beta Android 0.25.0 (4449) · 14 de diciembre de 2026
+
+- **Entrenar.** La importación de WOD y circuitos conserva la carga de cada estación, incluida la unidad y si es por mano. Al entrenar podés anotar el peso que usaste.
+- **Vista previa.** Este For Time de prueba tiene tres rondas, cinco minutos de límite y una estación de seis repeticiones con 30 lb por mano.
+
+<img src="assets/for-time.png" width="280" alt="Vista previa de For Time con 30 libras por mano en un Galaxy">
+
 ## Beta Android 0.25.0 (4448) · 14 de diciembre de 2026
 
 - **Cuenta.** Podés volver desde la guía web de DIEMUS e ingresar un código de confirmación o recuperación que ya recibiste.
