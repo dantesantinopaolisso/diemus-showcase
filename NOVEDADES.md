@@ -1,5 +1,11 @@
 # Novedades de DIEMUS
 
+## Beta Android 0.25.0 (4451) · 14 de diciembre de 2026
+
+- **Primer perfil.** Al confirmar una cuenta en una instalación sin perfil, DIEMUS abre el cuestionario y permite retomar las respuestas pendientes.
+- **Entrenamiento.** La progresión de circuitos conserva el formato del reloj y la carga. La revisión usa las cargas registradas en sesiones comparables.
+- **Disponibilidad.** La entrega del correo de verificación a direcciones externas sigue pendiente.
+
 ## Beta Android 0.25.0 (4450) · 14 de diciembre de 2026
 
 - **Perfil.** La etiqueta de Apariencia se ve completa en Preferencias.
