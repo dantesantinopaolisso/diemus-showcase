@@ -1,5 +1,13 @@
 # Novedades de DIEMUS
 
+## Beta Android 0.25.0 (4454) · 14 de diciembre de 2026
+
+- **Entrenar.** Autorregulación RIR permite ajustar repeticiones con sesiones comparables. Plan guiado considera la rutina reciente al preparar una sesión larga de gimnasio.
+- **Cuenta.** La confirmación y la recuperación por correo ya están habilitadas. Podés ingresar el código desde la app o desde la web de DIEMUS.
+- **Nutrición.** El catálogo offline conserva 1.504 formulaciones comerciales de Argentina y Paraguay.
+
+<img src="assets/metodologias-galaxy.png" width="280" alt="Metodologías de entrenamiento con Periodización por bloques y Autorregulación RIR en DIEMUS">
+
 ## Beta Android 0.25.0 (4451) · 14 de diciembre de 2026
 
 - **Primer perfil.** Al confirmar una cuenta en una instalación sin perfil, DIEMUS abre el cuestionario y permite retomar las respuestas pendientes.
