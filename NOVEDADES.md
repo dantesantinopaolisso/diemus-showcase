@@ -1,5 +1,10 @@
 # Novedades de DIEMUS
 
+## Beta Android 0.25.0 (4489) · 15 de diciembre de 2026
+
+- **Foto del plato.** Al preparar la imagen podés cancelar o seguir con la búsqueda manual. Si estabas cambiando de foto, DIEMUS conserva la anterior.
+- **Etiquetas.** El lector conserva los ceros declarados y deja para revisión los valores que el envase expresa como un límite.
+
 ## Beta Android 0.25.0 (4488) · 15 de diciembre de 2026
 
 - **Entrenar.** Cuando falta equipo en el lugar habitual ese día, DIEMUS puede conservar la actividad y su dosis si hay un único lugar guardado que sirve.
