@@ -1,5 +1,11 @@
 # Novedades de DIEMUS
 
+## Beta Android 0.25.0 (4483) · 15 de diciembre de 2026
+
+- **Importación desde Entrenar.** Elegí solo rutinas o un plan con rutinas y comidas. Nutrición mantiene su importador exclusivo de comidas.
+- **Continuidad de importación.** Al vincular una cuenta, DIEMUS puede reabrir el borrador del teléfono y reconocer un plan ya guardado. Los avisos se mantienen visibles durante la revisión.
+- **Recuperar la agenda.** Si un plan guiado recuperado coincide con una rutina pendiente, podés revisar las fechas antes de cambiar tu agenda. La copia en archivo conserva también los días completados.
+
 ## Beta Android 0.25.0 (4482) · 15 de diciembre de 2026
 
 - **Agenda de rutinas.** Podés respaldar las fechas y los días completados en tu cuenta. Activá también la copia de Rutinas y recetas para recuperar las fichas al cambiar de teléfono.
