@@ -1,5 +1,10 @@
 # Novedades de DIEMUS
 
+## Beta Android 0.25.0 (4488) · 15 de diciembre de 2026
+
+- **Entrenar.** Cuando falta equipo en el lugar habitual ese día, DIEMUS puede conservar la actividad y su dosis si hay un único lugar guardado que sirve.
+- **Nutrición.** Si movés el último entrenamiento de la semana, el menú sigue respetando el tiempo disponible para cocinar entre avisos de comidas cercanos.
+
 ## Beta Android 0.25.0 (4487) · 15 de diciembre de 2026
 
 - **Nutrición.** Un código de barras abierto desde Foto de plato vuelve a la revisión de la porción. Registrar espera a que se confirme el guardado y permite reintentar la misma operación.
