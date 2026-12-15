@@ -1,5 +1,17 @@
 # Novedades de DIEMUS
 
+## Beta Android 0.25.0 (4464) · 14 de diciembre de 2026
+
+- **Biblioteca ilustrada.** Esta versión incluye 763 ejercicios, 247 con ilustraciones originales de DIEMUS. Los movimientos que ganan claridad con una fase intermedia, como saltar soga, pueden verse en tres imágenes dentro de la misma ficha.
+- **Entrenar en casa.** Al confirmar una banda larga, el plan de cuerpo completo puede repartir las series entre empuje y tracción. Podés marcar que la banda no está disponible en un día concreto.
+- **Beta de iPhone.** La actualización de TestFlight y la verificación de fotos y etiquetas en el diario siguen en preparación.
+
+<p>
+  <img src="assets/soga-preparacion.webp" width="172" alt="Preparación para saltar soga con la cuerda por delante">
+  <img src="assets/soga-paso.webp" width="172" alt="Salto bajo con la soga pasando debajo de los pies">
+  <img src="assets/soga-aterrizaje.webp" width="172" alt="Aterrizaje suave al saltar soga">
+</p>
+
 ## Beta Android 0.25.0 (4455) · 14 de diciembre de 2026
 
 - **Historial de WOD.** El detalle de cada tramo muestra la carga prevista y la que registraste, con su unidad.

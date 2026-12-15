@@ -10,6 +10,7 @@
 ## Qué podés hacer con DIEMUS
 
 - **Entrenar con un plan propio.** Armá una rutina, generá un plan automático sin conexión, revisá una propuesta de Coach IA si tu cuenta tiene acceso o importá un plan externo.
+- **Consultar la técnica.** La biblioteca de Android reúne 763 fichas. Podés ver las fases del movimiento, el equipo y los músculos principales sin conexión.
 - **Prepararte para tu deporte.** Combiná el gimnasio con prácticas y partidos. La propuesta usa tu disponibilidad, equipo, objetivos y recuperación.
 - **Organizar tus comidas.** Prepará menús semanales o mensuales, elegí porciones y registrá lo que comiste. La beta de Android incluye más de 1.500 productos comerciales de Argentina y Paraguay disponibles sin conexión.
 - **Registrar tu progreso.** Llevá un historial de sesiones, comidas, hidratación y objetivos. Usá el temporizador de intervalos o compartí una rutina o receta en Comunidad.
