@@ -30,4 +30,4 @@
   </tr>
 </table>
 
-La beta de Android va por la versión **0.25.0 (4483)**. Las capturas muestran pantallas reales de Android. El acceso es por invitación. La próxima actualización de iPhone y la validación de fotos y etiquetas en TestFlight siguen en preparación. [Disponibilidad de la beta](https://diemus.online/descargar/)
+La beta de Android va por la versión **0.25.0 (4484)**. Las capturas muestran pantallas reales de Android. El acceso es por invitación. La próxima actualización de iPhone y la validación de fotos y etiquetas en TestFlight siguen en preparación. [Disponibilidad de la beta](https://diemus.online/descargar/)

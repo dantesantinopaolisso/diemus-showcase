@@ -1,5 +1,10 @@
 # Novedades de DIEMUS
 
+## Beta Android 0.25.0 (4484) · 15 de diciembre de 2026
+
+- **Calendario de gimnasio.** Los días guardados en perfiles de versiones anteriores se respetan al generar un plan o al compartir la disponibilidad con el importador.
+- **Foto del plato.** Ante un corte de conexión, podés reintentar el mismo pedido. Si la respuesta es inválida, la foto sigue disponible para revisar sin conexión o registrar el alimento a mano.
+
 ## Beta Android 0.25.0 (4483) · 15 de diciembre de 2026
 
 - **Importación desde Entrenar.** Elegí solo rutinas o un plan con rutinas y comidas. Nutrición mantiene su importador exclusivo de comidas.
