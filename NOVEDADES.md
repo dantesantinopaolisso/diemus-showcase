@@ -1,5 +1,10 @@
 # Novedades de DIEMUS
 
+## Beta Android 0.25.0 (4485) · 15 de diciembre de 2026
+
+- **Entrenar.** Al sugerir una fecha flexible, DIEMUS favorece un horario que permita acercarse a la duración objetivo entre días con recuperación equivalente.
+- **Nutrición.** El Coach contempla actividades que pasan de medianoche. Regenerar el menú del día usa el tiempo disponible para cocinar y conserva la comida compatible si ninguna alternativa entra en ese tiempo.
+
 ## Beta Android 0.25.0 (4484) · 15 de diciembre de 2026
 
 - **Calendario de gimnasio.** Los días guardados en perfiles de versiones anteriores se respetan al generar un plan o al compartir la disponibilidad con el importador.
