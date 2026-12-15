@@ -1,5 +1,18 @@
 # Novedades de DIEMUS
 
+## Beta Android 0.25.0 (4481) · 15 de diciembre de 2026
+
+- **Biblioteca.** La beta incluye 821 ejercicios y 500 fichas con ilustraciones originales. La flexión con despegue muestra el inicio, la fase en el aire y el apoyo al aterrizar. [Biblioteca de DIEMUS](https://diemus.online/entrenamiento/#fichas-ilustradas)
+- **Entrenamiento y Nutrición.** La vista previa del plan importado muestra las fechas, y el programa mantiene visibles los descansos al reabrirlo. El menú puede tener en cuenta esas rutinas agendadas. DIEMUS avisa cuando el plan se cruza con una sesión pendiente.
+- **Etiquetas sin conexión.** En Android se probó un rótulo real en modo avión. La app leyó la porción, dejó por revisar las cifras que no pudo reconocer y convirtió una corrección manual a valores por 100 g antes de abrir el formulario del producto.
+- **Disponibilidad.** Sigue la prueba por invitación. La próxima beta de iPhone y el recorrido completo de foto a diario siguen en preparación. [Estado de la beta](https://diemus.online/descargar/)
+
+<p>
+  <img src="assets/flexion-inicio.webp" width="172" alt="Inicio de la flexión con despegue, con los codos flexionados">
+  <img src="assets/flexion-despegue.webp" width="172" alt="Fase aérea de la flexión con las dos manos separadas del piso">
+  <img src="assets/flexion-apoyo.webp" width="172" alt="Recepción del apoyo con ambas manos">
+</p>
+
 ## Beta Android 0.25.0 (4464) · 14 de diciembre de 2026
 
 - **Biblioteca ilustrada.** Esta versión incluye 763 ejercicios, 247 con ilustraciones originales de DIEMUS. Los movimientos que ganan claridad con una fase intermedia, como saltar soga, pueden verse en tres imágenes dentro de la misma ficha.
