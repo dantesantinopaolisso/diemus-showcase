@@ -1,5 +1,10 @@
 # Novedades de DIEMUS
 
+## Beta Android 0.25.0 (4487) · 15 de diciembre de 2026
+
+- **Nutrición.** Un código de barras abierto desde Foto de plato vuelve a la revisión de la porción. Registrar espera a que se confirme el guardado y permite reintentar la misma operación.
+- **Entrenar.** La estimación de las superseries refleja los descansos compartidos. Al guardar, DIEMUS verifica que el grupo quepa en el tiempo disponible.
+
 ## Beta Android 0.25.0 (4486) · 15 de diciembre de 2026
 
 - **Importación.** Al reabrir un borrador, DIEMUS conserva los alimentos elegidos y los ejercicios que decidiste mantener como actividades personales.
