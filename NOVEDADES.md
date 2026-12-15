@@ -1,5 +1,10 @@
 # Novedades de DIEMUS
 
+## Beta Android 0.25.0 (4486) · 15 de diciembre de 2026
+
+- **Importación.** Al reabrir un borrador, DIEMUS conserva los alimentos elegidos y los ejercicios que decidiste mantener como actividades personales.
+- **Entrenar y Nutrición.** Las actividades guiadas verifican que haya tiempo para sus pausas. El menú mensual comprueba los cambios de agenda en sus propias fechas.
+
 ## Beta Android 0.25.0 (4485) · 15 de diciembre de 2026
 
 - **Entrenar.** Al sugerir una fecha flexible, DIEMUS favorece un horario que permita acercarse a la duración objetivo entre días con recuperación equivalente.
