@@ -1,5 +1,10 @@
 # Novedades de DIEMUS
 
+## Beta Android 0.25.0 (4482) · 15 de diciembre de 2026
+
+- **Agenda de rutinas.** Podés respaldar las fechas y los días completados en tu cuenta. Activá también la copia de Rutinas y recetas para recuperar las fichas al cambiar de teléfono.
+- **Etiquetas sin conexión.** Podés elegir la región de la tabla y volver a leerla. Los valores quedan disponibles para revisar antes de aplicarlos.
+
 ## Beta Android 0.25.0 (4481) · 15 de diciembre de 2026
 
 - **Biblioteca.** La beta incluye 821 ejercicios y 500 fichas con ilustraciones originales. La flexión con despegue muestra el inicio, la fase en el aire y el apoyo al aterrizar. [Biblioteca de DIEMUS](https://diemus.online/entrenamiento/#fichas-ilustradas)
